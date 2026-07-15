@@ -1,0 +1,33 @@
+h1, h2{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+#question{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    gap: 1rem;
+}
+.options{
+    padding: 1rem;
+}
+#score{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 80px;
+    margin-top: 0.3rem;
+    font-size: 3rem;
+    line-height: 80px;
+}
+#next{
+    margin-top: 30px;
+    font-size: 2rem;
+}
+.hide{
+    display: none;
+}
+.hi{
+    display: none;
+}
